@@ -56,7 +56,8 @@ RUN apt update && apt install -y fonts-dejavu
 # Install additional Python packages
 RUN mamba install -y -c conda-forge \
     seaborn \
-    openpyxl
+    openpyxl \
+    pyarrow
 
 # Create cirro environment with pip and install cirro
 RUN mamba create -y -n cirro python=3.10 pip
